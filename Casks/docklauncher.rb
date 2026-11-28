@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "docklauncher" do
-  version "3.0.3"
-  sha256 "42410a2379ba5296aeb7076fd27cdd2e64294d0cedc14cfeeecf4d1a982cec4a"
+  version "3.1.0"
+  sha256 "bf23a24449b07e7092c2d25746574a48ad47f1447a93561658f292227ffc7ee3"
 
   url "https://github.com/Whiptheer/DockLauncher/releases/download/v#{version}/DockLauncher-v#{version}.zip"
   name "DockLauncher"
